@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Shaik Abdul Azeez 👋
 
-<!--
-**abdul-tech-ai/abdul-tech-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+Software Developer passionate about AI, Full Stack Development, and scalable technology products.
 
-Here are some ideas to get you started:
+Currently pursuing Software Development certification at IIT Mandi (Expected 2026) and continuously building projects in AI systems, web development, and automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech Stack
+- Java
+- Python
+- JavaScript
+- React
+- Node.js
+- MongoDB
+- SQL
+- Git & GitHub
+
+## 🌟 Current Focus
+- Data Structures & Algorithms
+- Full Stack Development
+- AI-powered Applications
+- System Design
+- Open Source
+
+## 📌 Projects
+- AI Resume Analyzer
+- MERN Task Manager
+- Chat Application
+- Offline AI Assistant
+- Portfolio Website
+
+## 📫 Connect With Me
+- LinkedIn: www.linkedin.com/in/abdul-azeez-shaik-442425309
